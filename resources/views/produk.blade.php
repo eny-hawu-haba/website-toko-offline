@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Produk | Styles Squad</title>
     <style>
         * { box-sizing: border-box; }
@@ -59,7 +60,7 @@
 </head>
 <body>
 <header>
-    <a href="{{ route('home') }}" class="back" aria-label="Kembali ke beranda">←</a>
+    <a href="{{ route('home') }}" class="back" aria-label="Kembali ke beranda">â†</a>
     <a href="{{ route('home') }}" class="logo">STYLES <span>SQUAD</span></a>
     <a href="{{ route('keranjang') }}" class="cart-link" aria-label="Keranjang Belanja{{ $cartCount > 0 ? ', '.$cartCount.' barang' : '' }}" title="Keranjang Belanja">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -134,7 +135,7 @@
                     <p class="price-original"><s>Rp{{ number_format($product->harga, 0, ',', '.') }}</s></p>
                     <p class="price">
                         Rp{{ number_format($product->hargaPromo(), 0, ',', '.') }}
-                        <span class="discount-badge">{{ $product->promoAktif->nama }} · Diskon {{ $product->promoAktif->persentase_diskon }}%</span>
+                        <span class="discount-badge">{{ $product->promoAktif->nama }} Â· Diskon {{ $product->promoAktif->persentase_diskon }}%</span>
                     </p>
                 @else
                     <p class="price">Rp{{ number_format($product->harga, 0, ',', '.') }}</p>
@@ -172,6 +173,6 @@
     @endforelse
 </main>
 
-<footer>© 2026 Styles Squad · Gaya Kamu, Cerita Kamu.</footer>
+<footer>Â© 2026 Styles Squad Â· Gaya Kamu, Cerita Kamu.</footer>
 </body>
 </html>

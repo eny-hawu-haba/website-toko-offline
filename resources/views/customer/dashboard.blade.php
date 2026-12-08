@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Dashboard Pelanggan | Styles Squad</title>
     <style>
         * { box-sizing: border-box; }
@@ -41,6 +42,6 @@
 
     @include('partials.account-profile')
 </main>
-<footer>© 2026 Styles Squad · Gaya Kamu, Cerita Kamu.</footer>
+<footer>Â© 2026 Styles Squad Â· Gaya Kamu, Cerita Kamu.</footer>
 </body>
 </html>

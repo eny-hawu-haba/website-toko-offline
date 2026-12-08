@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>{{ $settings->store_name }} | Fashion Store</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -368,7 +369,7 @@
     <header class="header">
 
         <button class="menu-button" onclick="openMenu()" aria-label="Buka menu">
-            ☰
+            â˜°
         </button>
 
         <div class="logo">
@@ -385,40 +386,40 @@
 
         <div class="sidebar-header">
             <h2>{{ $settings->store_name }}</h2>
-            <button class="close-button" onclick="closeMenu()">×</button>
+            <button class="close-button" onclick="closeMenu()">Ã—</button>
         </div>
 
         <p class="menu-title">MENU UTAMA</p>
 
-        <a href="{{ route('home') }}">⌂ Beranda</a>
-        <a href="{{ route('produk') }}">♧ Produk</a>
-        <a href="{{ route('promo') }}">✦ Promo</a>
-        <a href="{{ route('keranjang') }}" onclick="closeMenu()"><span aria-hidden="true">🛒</span> Keranjang</a>
+        <a href="{{ route('home') }}">âŒ‚ Beranda</a>
+        <a href="{{ route('produk') }}">â™§ Produk</a>
+        <a href="{{ route('promo') }}">âœ¦ Promo</a>
+        <a href="{{ route('keranjang') }}" onclick="closeMenu()"><span aria-hidden="true">ðŸ›’</span> Keranjang</a>
 
         <p class="menu-title">AKUN</p>
 
         @auth
             @if(auth()->user()->role === 'admin')
-                <a href="{{ route('admin.dashboard') }}">♙ {{ auth()->user()->name }} · Dashboard Admin</a>
+                <a href="{{ route('admin.dashboard') }}">â™™ {{ auth()->user()->name }} Â· Dashboard Admin</a>
             @elseif(auth()->user()->role === 'cashier')
-                <a href="{{ route('kasir.dashboard') }}">♙ {{ auth()->user()->name }} · Dashboard Kasir</a>
+                <a href="{{ route('kasir.dashboard') }}">â™™ {{ auth()->user()->name }} Â· Dashboard Kasir</a>
             @else
-                <a href="{{ route('customer.dashboard') }}">♙ {{ auth()->user()->name }} · Profil Saya</a>
+                <a href="{{ route('customer.dashboard') }}">â™™ {{ auth()->user()->name }} Â· Profil Saya</a>
             @endif
         @else
-            <a href="{{ route('register') }}">＋ Daftar Akun</a>
+            <a href="{{ route('register') }}">ï¼‹ Daftar Akun</a>
         @endauth
 
             @auth
                 @if(auth()->user()->role === 'admin')
-                    <a href="{{ route('admin.settings.edit') }}">⚙ Pengaturan Website</a>
+                    <a href="{{ route('admin.settings.edit') }}">âš™ Pengaturan Website</a>
                 @endif
             @endauth
 
         <p class="menu-title">INFORMASI TOKO</p>
 
-        <a href="{{ route('about') }}" onclick="closeMenu()">◈ Tentang Kami</a>
-        <a href="{{ route('contact') }}" onclick="closeMenu()">☎ Kontak Kami</a>
+        <a href="{{ route('about') }}" onclick="closeMenu()">â—ˆ Tentang Kami</a>
+        <a href="{{ route('contact') }}" onclick="closeMenu()">â˜Ž Kontak Kami</a>
 
     </aside>
 
@@ -439,7 +440,7 @@
             </p>
 
             <a href="{{ route('produk') }}" class="btn-primary">
-                Lihat Koleksi Produk →
+                Lihat Koleksi Produk â†’
             </a>
 
         </div>
@@ -556,7 +557,7 @@
 
     <!-- COPYRIGHT -->
     <div class="footer-bottom">
-        © 2026 Styles Squad. All Rights Reserved.
+        Â© 2026 Styles Squad. All Rights Reserved.
         <br>
         Gaya Kamu, Cerita Kamu.
     </div>

@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Pesanan Masuk - Styles Squad</title>
     <style>
         * { box-sizing: border-box; }
@@ -60,10 +61,10 @@
                     <span class="pill {{ $order->payment_status === 'paid' ? 'paid' : ($order->payment_method === 'COD' ? 'unpaid' : 'awaiting') }}">{{ $order->paymentStatusLabel() }}</span>
                 </div>
             </div>
-            <p><strong>{{ $order->customer_name }}</strong> · {{ $order->customer_phone }}</p>
+            <p><strong>{{ $order->customer_name }}</strong> Â· {{ $order->customer_phone }}</p>
             @foreach($order->items as $item)
                 <div class="line">
-                    <span>{{ $item->product_name }} · Ukuran {{ $item->size ?? '-' }} × {{ $item->quantity }}</span>
+                    <span>{{ $item->product_name }} Â· Ukuran {{ $item->size ?? '-' }} Ã— {{ $item->quantity }}</span>
                     <span>Rp{{ number_format($item->price * $item->quantity, 0, ',', '.') }}</span>
                 </div>
             @endforeach

@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Checkout - Styles Squad</title>
 
     <style>
@@ -233,7 +234,7 @@
 <body>
 
 <header class="header">
-    <a href="{{ route('keranjang') }}" class="back">←</a>
+    <a href="{{ route('keranjang') }}" class="back">â†</a>
     <div class="logo">STYLES SQUAD</div>
 </header>
 
@@ -317,7 +318,7 @@
                                    required>
                             <div>
                                 <strong>Bayar di Tempat (COD)</strong>
-                                <small>Offline — bayar ketika pesanan diterima.</small>
+                                <small>Offline â€” bayar ketika pesanan diterima.</small>
                             </div>
                         </label>
 
@@ -328,7 +329,7 @@
                                    {{ old('metode_pembayaran') == 'QRIS' ? 'checked' : '' }}>
                             <div>
                                 <strong>QRIS</strong>
-                                <small>Online — QRIS, konfirmasi pembayaran oleh toko.</small>
+                                <small>Online â€” QRIS, konfirmasi pembayaran oleh toko.</small>
                             </div>
                         </label>
 
@@ -339,7 +340,7 @@
                                    {{ old('metode_pembayaran') == 'Transfer Bank' ? 'checked' : '' }}>
                             <div>
                                 <strong>Transfer Bank</strong>
-                                <small>Online — transfer bank, konfirmasi pembayaran oleh toko.</small>
+                                <small>Online â€” transfer bank, konfirmasi pembayaran oleh toko.</small>
                             </div>
                         </label>
 
@@ -382,11 +383,11 @@
                                 @if(($item['persentase_diskon'] ?? 0) > 0)
                                     <s>Rp{{ number_format($item['harga_asli'] ?? 0, 0, ',', '.') }}</s>
                                     Rp{{ number_format($item['harga'] ?? 0, 0, ',', '.') }}
-                                    ({{ $item['nama_promo'] }} · Diskon {{ $item['persentase_diskon'] }}%)
+                                    ({{ $item['nama_promo'] }} Â· Diskon {{ $item['persentase_diskon'] }}%)
                                 @else
                                     Rp{{ number_format($item['harga'] ?? 0, 0, ',', '.') }}
                                 @endif
-                                · Ukuran {{ $item['ukuran'] ?? '-' }}
+                                Â· Ukuran {{ $item['ukuran'] ?? '-' }}
                             </div>
                         </div>
 

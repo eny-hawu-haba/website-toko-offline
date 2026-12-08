@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Stok Produk - Styles Squad</title>
     <style>
         * { box-sizing: border-box; }
@@ -83,7 +84,7 @@
                         <tr>
                             <td>
                                 <span class="product-name">{{ $product->nama }}</span>
-                                <span class="muted">{{ $product->kode_produk }} · {{ $product->merek ?: '-' }}</span>
+                                <span class="muted">{{ $product->kode_produk }} Â· {{ $product->merek ?: '-' }}</span>
                             </td>
                             <td>{{ $product->kategori }}</td>
                             <td>Rp{{ number_format($product->harga, 0, ',', '.') }}</td>

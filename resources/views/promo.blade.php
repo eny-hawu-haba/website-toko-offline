@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Promo | {{ $settings->store_name }}</title>
 
     <style>
@@ -218,7 +219,7 @@
 </head>
 <body>
 <header>
-    <a class="back" href="{{ route('home') }}" aria-label="Kembali ke beranda">←</a>
+    <a class="back" href="{{ route('home') }}" aria-label="Kembali ke beranda">â†</a>
     <a class="brand" href="{{ route('home') }}">{{ $settings->store_name }}</a>
 </header>
 
@@ -246,7 +247,7 @@
                             <div class="promo-photo" role="img" aria-label="Foto belum tersedia"></div>
                         @endif
                         <div class="promo-product-info">
-                            <span class="discount-badge">{{ $promo->nama }} · Diskon {{ $promo->persentase_diskon }}%</span>
+                            <span class="discount-badge">{{ $promo->nama }} Â· Diskon {{ $promo->persentase_diskon }}%</span>
                             @if($isScheduled)
                                 <span class="discount-badge">Terjadwal</span>
                             @endif
@@ -267,6 +268,6 @@
     </section>
 </main>
 
-<footer>© 2026 {{ $settings->store_name }}</footer>
+<footer>Â© 2026 {{ $settings->store_name }}</footer>
 </body>
 </html>

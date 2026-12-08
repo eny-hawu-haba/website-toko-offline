@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>@yield('title', 'Dashboard Admin') - Styles Squad</title>
 
     <style>
@@ -253,11 +254,11 @@
     <aside class="sidebar">
         <p class="sidebar-title">MENU ADMIN</p>
         <nav aria-label="Menu admin">
-            <a class="{{ request()->routeIs('admin.products.*') ? 'active' : '' }}" href="{{ route('admin.products.index') }}" @if(request()->routeIs('admin.products.*')) aria-current="page" @endif><span class="nav-icon" aria-hidden="true">▣</span>Kelola Produk</a>
+            <a class="{{ request()->routeIs('admin.products.*') ? 'active' : '' }}" href="{{ route('admin.products.index') }}" @if(request()->routeIs('admin.products.*')) aria-current="page" @endif><span class="nav-icon" aria-hidden="true">â–£</span>Kelola Produk</a>
             <a class="{{ request()->routeIs('admin.promos.*') ? 'active' : '' }}" href="{{ route('admin.promos.index') }}" @if(request()->routeIs('admin.promos.*')) aria-current="page" @endif><span class="nav-icon" aria-hidden="true">%</span>Kelola Promo</a>
-            <a class="{{ request()->routeIs('admin.orders.*') ? 'active' : '' }}" href="{{ route('admin.orders.index') }}" @if(request()->routeIs('admin.orders.*')) aria-current="page" @endif><span class="nav-icon" aria-hidden="true">▤</span>Riwayat Pembeli</a>
-            <a href="{{ route('home') }}"><span class="nav-icon" aria-hidden="true">◉</span>Website Toko</a>
-            <a class="{{ request()->routeIs('admin.settings.*') ? 'active' : '' }}" href="{{ route('admin.settings.edit') }}" @if(request()->routeIs('admin.settings.*')) aria-current="page" @endif><span class="nav-icon" aria-hidden="true">⚙</span>Pengaturan Website</a>
+            <a class="{{ request()->routeIs('admin.orders.*') ? 'active' : '' }}" href="{{ route('admin.orders.index') }}" @if(request()->routeIs('admin.orders.*')) aria-current="page" @endif><span class="nav-icon" aria-hidden="true">â–¤</span>Riwayat Pembeli</a>
+            <a href="{{ route('home') }}"><span class="nav-icon" aria-hidden="true">â—‰</span>Website Toko</a>
+            <a class="{{ request()->routeIs('admin.settings.*') ? 'active' : '' }}" href="{{ route('admin.settings.edit') }}" @if(request()->routeIs('admin.settings.*')) aria-current="page" @endif><span class="nav-icon" aria-hidden="true">âš™</span>Pengaturan Website</a>
         </nav>
     </aside>
 
@@ -270,7 +271,7 @@
 
             @yield('admin-content')
 
-            <footer>{{ $settings->store_name }} — {{ $settings->tagline }}</footer>
+            <footer>{{ $settings->store_name }} â€” {{ $settings->tagline }}</footer>
         </div>
     </main>
 </div>

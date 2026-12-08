@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Dashboard Kasir - Styles Squad</title>
     <style>
         :root {
@@ -432,7 +433,7 @@
             border-radius: 50%;
             background: var(--cashier-lavender-soft);
             color: var(--cashier-sky);
-            content: "♙";
+            content: "â™™";
             font-size: 20px;
             vertical-align: middle;
         }
@@ -496,7 +497,7 @@
 <main class="kasir-page-main">
     <section class="welcome">
         <h1>Selamat datang, {{ auth()->user()->name }}!</h1>
-        <p>Ringkasan aktivitas kasir · {{ now()->format('d/m/Y') }}</p>
+        <p>Ringkasan aktivitas kasir Â· {{ now()->format('d/m/Y') }}</p>
     </section>
 
     @if(session('success'))
@@ -564,12 +565,12 @@
             <h2>Menu Kasir</h2>
         </div>
         <div class="menu-grid">
-            <a class="menu-item" href="{{ route('kasir.sales.create') }}">🛒 Transaksi Baru<small>Cari dan pilih produk untuk pelanggan di toko.</small></a>
-            <a class="menu-item" href="{{ route('kasir.orders.index', ['filter' => 'incoming']) }}">📦 Pesanan Masuk<small>Lihat pesanan online yang baru dibuat.</small></a>
-            <a class="menu-item" href="{{ route('kasir.orders.index', ['filter' => 'pending']) }}">💳 Menunggu Pembayaran<small>Lihat pesanan yang belum lunas.</small></a>
-            <a class="menu-item" href="{{ route('kasir.orders.index', ['filter' => 'confirm']) }}">✅ Konfirmasi Pesanan<small>Konfirmasi pembayaran COD di toko.</small></a>
-            <a class="menu-item" href="{{ route('kasir.sales.index') }}">🧾 Riwayat Transaksi<small>Buka transaksi kasir dan cetak ulang struk.</small></a>
-            <a class="menu-item" href="{{ route('kasir.sales.index') }}">🖨️ Cetak Struk<small>Pilih transaksi dari riwayat untuk mencetak struk.</small></a>
+            <a class="menu-item" href="{{ route('kasir.sales.create') }}">ðŸ›’ Transaksi Baru<small>Cari dan pilih produk untuk pelanggan di toko.</small></a>
+            <a class="menu-item" href="{{ route('kasir.orders.index', ['filter' => 'incoming']) }}">ðŸ“¦ Pesanan Masuk<small>Lihat pesanan online yang baru dibuat.</small></a>
+            <a class="menu-item" href="{{ route('kasir.orders.index', ['filter' => 'pending']) }}">ðŸ’³ Menunggu Pembayaran<small>Lihat pesanan yang belum lunas.</small></a>
+            <a class="menu-item" href="{{ route('kasir.orders.index', ['filter' => 'confirm']) }}">âœ… Konfirmasi Pesanan<small>Konfirmasi pembayaran COD di toko.</small></a>
+            <a class="menu-item" href="{{ route('kasir.sales.index') }}">ðŸ§¾ Riwayat Transaksi<small>Buka transaksi kasir dan cetak ulang struk.</small></a>
+            <a class="menu-item" href="{{ route('kasir.sales.index') }}">ðŸ–¨ï¸ Cetak Struk<small>Pilih transaksi dari riwayat untuk mencetak struk.</small></a>
         </div>
     </section>
 
@@ -657,7 +658,7 @@
                                 <span class="status">{{ $order->status === 'completed' ? 'Selesai' : ($order->status === 'processing' ? 'Diproses' : 'Pesanan baru') }}</span>
                             </div>
                             <p>
-                                {{ $order->customer_name }} · Rp{{ number_format($order->total, 0, ',', '.') }}
+                                {{ $order->customer_name }} Â· Rp{{ number_format($order->total, 0, ',', '.') }}
                                 <br>
                                 <span class="status {{ $order->payment_status === 'paid' ? 'paid' : ($order->payment_method === 'COD' ? 'unpaid' : 'awaiting') }}">
                                     {{ $order->paymentStatusLabel() }}

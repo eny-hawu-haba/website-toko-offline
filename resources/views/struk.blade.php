@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Struk Pesanan {{ $order->order_number }} | Styles Squad</title>
     <style>
         * { box-sizing: border-box; }
@@ -28,7 +29,7 @@
 <body>
 <main class="receipt">
     <div class="logo">STYLES SQUAD</div>
-    <p class="center muted">FASHION STORE · SABU RAIJUA - NTT</p>
+    <p class="center muted">FASHION STORE Â· SABU RAIJUA - NTT</p>
     <hr>
     <h3 class="center">STRUK PEMBAYARAN</h3>
     <div class="row"><span>No. pesanan</span><span>{{ $order->order_number }}</span></div>
@@ -67,7 +68,7 @@
         <div class="item">
             <div>{{ $item->product_name }}</div>
             <div class="row">
-                <span>Ukuran {{ $item->size ?? '-' }} · {{ $item->quantity }} x Rp{{ number_format($item->price, 0, ',', '.') }}</span>
+                <span>Ukuran {{ $item->size ?? '-' }} Â· {{ $item->quantity }} x Rp{{ number_format($item->price, 0, ',', '.') }}</span>
                 <span>Rp{{ number_format($item->price * $item->quantity, 0, ',', '.') }}</span>
             </div>
         </div>

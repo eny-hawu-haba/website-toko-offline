@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Riwayat Transaksi Kasir - Styles Squad</title>
     <style>
         * { box-sizing: border-box; }
@@ -46,21 +47,21 @@
             <div class="heading">
                 <div>
                     <strong>{{ $order->order_number }}</strong>
-                    <div class="muted">{{ $order->created_at->format('d/m/Y H:i') }} · {{ $order->customer_name }}</div>
+                    <div class="muted">{{ $order->created_at->format('d/m/Y H:i') }} Â· {{ $order->customer_name }}</div>
                 </div>
                 <span class="pill">{{ $order->paymentStatusLabel() }}</span>
             </div>
             <div class="items">
                 @foreach($order->items as $item)
                     <div class="line">
-                        <span>{{ $item->product_name }} · Ukuran {{ $item->size ?? '-' }} × {{ $item->quantity }}</span>
+                        <span>{{ $item->product_name }} Â· Ukuran {{ $item->size ?? '-' }} Ã— {{ $item->quantity }}</span>
                         <span>Rp{{ number_format($item->price * $item->quantity, 0, ',', '.') }}</span>
                     </div>
                 @endforeach
             </div>
             <div class="line">
-                <strong>Total · Rp{{ number_format($order->total, 0, ',', '.') }}</strong>
-                <span class="muted">Tunai diterima Rp{{ number_format($order->cash_received, 0, ',', '.') }} · Kembalian Rp{{ number_format($order->change_given, 0, ',', '.') }}</span>
+                <strong>Total Â· Rp{{ number_format($order->total, 0, ',', '.') }}</strong>
+                <span class="muted">Tunai diterima Rp{{ number_format($order->cash_received, 0, ',', '.') }} Â· Kembalian Rp{{ number_format($order->change_given, 0, ',', '.') }}</span>
             </div>
             <div class="actions">
                 <a class="button" href="{{ route('kasir.sales.receipt', $order) }}">Lihat / Cetak Struk</a>

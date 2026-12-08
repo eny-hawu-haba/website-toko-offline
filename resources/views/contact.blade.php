@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Kontak Kami | {{ $settings->store_name }}</title>
 
     <style>
@@ -139,7 +140,7 @@
 </head>
 <body>
 <header>
-    <a class="back" href="{{ route('home') }}" aria-label="Kembali ke beranda">←</a>
+    <a class="back" href="{{ route('home') }}" aria-label="Kembali ke beranda">â†</a>
     <a class="brand" href="{{ route('home') }}">{{ $settings->store_name }}</a>
     <a class="cart" href="{{ route('keranjang') }}">Keranjang</a>
 </header>

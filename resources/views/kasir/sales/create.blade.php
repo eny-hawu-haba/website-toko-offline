@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('css/mobile.css') }}">
     <title>Transaksi Baru - Styles Squad</title>
     <style>
         * { box-sizing: border-box; }
@@ -148,7 +149,7 @@
                                 <tr>
                                     <td>
                                         <span class="product-name">{{ $product->nama }}</span>
-                                        <span class="muted">{{ $product->kode_produk }} · {{ $product->kategori }}</span>
+                                        <span class="muted">{{ $product->kode_produk }} Â· {{ $product->kategori }}</span>
                                     </td>
                                     <td>{{ $product->stok }}</td>
                                     <td class="price">Rp{{ number_format($product->harga, 0, ',', '.') }}</td>
@@ -273,8 +274,8 @@
 
 <dialog id="payment-dialog" aria-labelledby="payment-dialog-title">
     <div class="modal">
-        <button class="modal-close" id="close-confirmation" type="button" aria-label="Tutup">×</button>
-        <div class="modal-icon" aria-hidden="true">▣</div>
+        <button class="modal-close" id="close-confirmation" type="button" aria-label="Tutup">Ã—</button>
+        <div class="modal-icon" aria-hidden="true">â–£</div>
         <h2 id="payment-dialog-title">Konfirmasi Pembayaran</h2>
         <p class="modal-copy">Pastikan jumlah pembayaran sudah sesuai sebelum transaksi disimpan.</p>
         <div class="payment-summary">
@@ -297,7 +298,7 @@
         </div>
         <div class="modal-actions">
             <button class="button secondary" id="review-payment" type="button">Periksa Lagi</button>
-            <button class="button" id="confirm-payment" type="submit" form="payment-form" @disabled($cartLines === [])>✓ Konfirmasi &amp; Bayar</button>
+            <button class="button" id="confirm-payment" type="submit" form="payment-form" @disabled($cartLines === [])>âœ“ Konfirmasi &amp; Bayar</button>
         </div>
     </div>
 </dialog>
